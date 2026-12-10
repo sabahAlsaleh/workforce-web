@@ -1,0 +1,5 @@
+Starta Python-servern: 
+ .\.venv\Scripts\python.exe -m uvicorn main:app --reload
+
+Starta React:
+npm run dev
